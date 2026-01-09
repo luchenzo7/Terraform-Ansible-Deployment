@@ -1,0 +1,26 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+.terraform.lock.hcl
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Sensitive
+*.pem
+*.key
+*.p12
+*.pfx
+*.env
+
+# Ansible
+*.retry
+*.log
+.ansible/
+ansible/inventory/*.cache
+ansible/inventory/*.retry

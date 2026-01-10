@@ -10,6 +10,8 @@ override.tf
 override.tf.json
 *_override.tf
 *_override.tf.json
+# Terraform variable files (local-only)
+terraform.tfvars
 
 # Sensitive
 *.pem
@@ -24,3 +26,5 @@ override.tf.json
 .ansible/
 ansible/inventory/*.cache
 ansible/inventory/*.retry
+# Generated Ansible inventory
+ansible/inventory/hosts.ini

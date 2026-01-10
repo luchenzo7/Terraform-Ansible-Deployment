@@ -1,0 +1,7 @@
+project_name = "tc3"
+aws_region   = "us-east-1"
+
+allowed_ssh_cidr      = "X.X.X.X/32"
+key_name              = "your-ec2-keypair-name"
+challenge_bucket_name = "your-unique-bucket-name"
+ansible_private_key_path = "~/.ssh/your-key.pem"
